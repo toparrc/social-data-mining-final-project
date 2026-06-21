@@ -1,0 +1,10 @@
+# Core analysis
+numpy>=1.23
+pandas>=1.5
+matplotlib>=3.6
+statsmodels>=0.14
+scipy>=1.9
+openpyxl>=3.1
+
+# Semi-automated SEDE browser download
+playwright>=1.40

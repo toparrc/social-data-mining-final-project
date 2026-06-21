@@ -1,0 +1,27 @@
+# Source code, SQL, documentation, and figures are tracked by default.
+# Ignore only local data, backups, browser state, caches, and generated tables.
+data/
+backup*/
+*backup*/
+outputs_backup*/
+.sede_browser_profile/
+**/__pycache__/
+**/*.py[cod]
+**/.DS_Store
+**/.ipynb_checkpoints/
+
+# Generated data and table files are not committed, regardless of location.
+*.csv
+*.xlsx
+*.pkl
+*.pickle
+*.parquet
+*.feather
+
+# Non-figure output artifacts
+outputs/**/*.txt
+outputs/**/*.json
+
+# Local reports and rerun logs are not part of the public repository
+Q1_ANALYSIS_REPORT.md
+rerun_change_log.txt
